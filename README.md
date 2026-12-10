@@ -4,11 +4,40 @@ KITE is a lead-operations platform. It takes inbound leads from forms, spreadshe
 
 This repository documents how it is built and why. The application source is not in this repository. The live product is at [kitehq.app](https://www.kitehq.app).
 
+## Try it
+
+- **Sandbox demo:** [kitehq.app/interactive-demo](https://kitehq.app/interactive-demo) — a hands-on demo with seeded data. The page offers two modes: a full interactive demo backed by live Supabase (quick verification), and a no‑sign‑in read‑only demo.
+- **Guided tour:** a 9‑step walkthrough (inbox → scoring → routing → SLA) runs inside the demo and can be replayed any time from **Restart Tour**.
+
 ## The problem
 
 Inbound leads arrive messy and in several places: a web form, a spreadsheet export, a WhatsApp message. Two things go wrong. Leads that are ready to buy wait in a queue while a rep works through leads that were never going to convert. And nobody can say how long a lead sat before anyone touched it.
 
 KITE puts every lead in one inbox, scores it, flags what is missing, assigns an owner, and raises an alert when a ready lead sits too long.
+
+## Screenshots
+
+> Lead names and company identifiers are blurred. These views use KITE's built‑in demo, which runs on synthetic data.
+
+### Inbox — one accountable queue
+![KITE inbox](assets/01-inbox.jpg)
+
+Every inbound lead in one place, with score, qualification, readiness, confidence, owner and SLA status.
+
+### A scored lead
+![Scored lead detail](assets/02-scored-lead.jpg)
+
+The opportunity brief, fit signals, lead snapshot and qualification summary — with the SLA clock on the right.
+
+### Rules — thresholds and SLA
+![Rules page](assets/03-rules.jpg)
+
+Sales Ready and Nurture thresholds (70 / 45 by default) and the Sales Ready SLA window (30 minutes), configurable per workspace.
+
+### SLA alert
+![SLA breach notifications](assets/04-sla-alert.jpg)
+
+When a Sales Ready lead sits past its SLA window, KITE logs a breach and raises a notification.
 
 ## How a lead moves through it
 
@@ -77,6 +106,7 @@ docs/
   security-model.md   workspace isolation, admin-only secrets, webhook safety
   integrations.md     the services KITE talks to
   schema.sql          the 26 database migrations joined in order, with identifiers removed
+assets/               product screenshots used in this README (identifiers blurred)
 ```
 
 Built by Oliver Taylor. [LinkedIn](https://www.linkedin.com/in/oliver-taylor0)
