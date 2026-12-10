@@ -6,8 +6,8 @@ This repository documents how it is built and why. The application source is not
 
 ## Try it
 
-- **Sandbox demo:** [kitehq.app/interactive-demo](https://kitehq.app/interactive-demo) — a hands-on demo with seeded data. The page offers two modes: a full interactive demo backed by live Supabase (quick verification), and a no‑sign‑in read‑only demo.
-- **Guided tour:** a 9‑step walkthrough (inbox → scoring → routing → SLA) runs inside the demo and can be replayed any time from **Restart Tour**.
+- **Sandbox demo:** [kitehq.app/interactive-demo?tour=spotlight](https://kitehq.app/interactive-demo?tour=spotlight) — a read‑only demo on sample data, no sign‑in required.
+- **Spotlight tour:** the link automatically starts a 9‑step spotlight tour (inbox → scoring → routing → SLA) that dims the page and highlights one feature at a time. Replay it any time from **Restart Tour** in the demo banner.
 
 ## The problem
 
